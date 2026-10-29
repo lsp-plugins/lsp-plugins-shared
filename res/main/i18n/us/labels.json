@@ -489,6 +489,8 @@
 
 	"makeup": "Makeup",
 	"makeup_:db": "Makeup\n(dB)",
+	
+	"matching": "Matching",
 
 	"material": {
 		"absorption": "Absorption",
@@ -837,6 +839,7 @@
 		"amplitude": "Amplitude",
 		"clip": "Clip",
 		"clipping": "Clipping",
+		"compensate": "Compensate",
 		"curr_ent": "Curr",
 		"dc_compensate": "DC compensate",
 		"dc_offset": "DC offset",

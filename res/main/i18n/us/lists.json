@@ -95,6 +95,7 @@
 			"72dbo": "72 dB/oct",
 			"84dbo": "84 dB/oct",
 			"96dbo": "96 dB/oct",
+			"auto": "Auto",
 			"off": "Off",
 			"x1": "x1",
 			"x2": "x2",
@@ -102,10 +103,13 @@
 			"x4": "x4"
 		},
 		"type": {
-			"fir": "FIR",
-			"fft": "FFT",
+			"fir_lp": "Linear phase (FIR)",
+			"fir_mp": "Minimum phase (FIR)",
+			"fft_lp": "Linear phase (FFT)",
+			"fft_mp": "Minimum phase (FFT)",
 			"iir": "Zero-latency (IIR)",
-			"spm": "Linear phase (SPM)"
+			"spm_lp": "Linear phase (SPM)",
+			"spm_mp": "Minimum phase (SPM)"
 		}
 	},
 
@@ -137,6 +141,8 @@
 			"hamming": "Hamming",
 			"hann": "Hann",
 			"hann_poisson": "Hann-Poisson",
+			"kaiser": "Kaiser",
+			"kaiser_bessel_derived": "Kaiser-Bessel Derived",
 			"lanczos": "Lanczos",
 			"nuttall": "Nuttall",
 			"parzen": "Parzen",
@@ -224,13 +230,6 @@
 			"pre_eq": "Pre-eq"
 		},
 		"slope": {
-			"6dbo": "6 dB/oct",
-			"12dbo": "12 dB/oct",
-			"18dbo": "18 dB/oct",
-			"24dbo": "24 dB/oct",
-			"30dbo": "30 dB/oct",
-			"36dbo": "36 dB/oct",
-			"off": "Off",
 			"x1": "x1",
 			"x2": "x2",
 			"x3": "x3",
@@ -239,12 +238,6 @@
 			"x8": "x8",
 			"x12": "x12",
 			"x16": "x16"
-		},
-		"type": {
-			"fir": "FIR",
-			"fft": "FFT",
-			"iir": "Zero-latency (IIR)",
-			"spm": "Linear phase (SPM)"
 		}
 	},
 
@@ -354,7 +347,8 @@
 	},
 
 	"rendering": {
-		"glx_opengl_v2": "OpenGL 2.0 (GLX)"
+		"glx_opengl_v2": "OpenGL 2.0 (GLX)",
+		"wgl_opengl_v2": "OpenGL 2.0 (WGL)"
 	},
 
 	"sidechain": {
