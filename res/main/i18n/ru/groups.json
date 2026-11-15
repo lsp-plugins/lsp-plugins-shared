@@ -50,6 +50,7 @@
 	"midi_setup": "Настройка MIDI",
 	"mix": "Mix",
 	"monitoring": "Мониторинг",
+	"ms_adjust": "Настройка Мид/Сайд",
 	
 	"oscillator_function": "Функция осциллятора",
 	"oscilloscope": {
@@ -105,6 +106,8 @@
 	"signal": "Сигнал",
 	"signal_n": "Сигнал {@id}",
 	"signals": "Сигналы",
+	
+	"stereo_adjust": "Настройка стерео",
 	
 	"test_signal": "Тестовый сигнал",
 	"tempo_settings": "Настройки темпа",
