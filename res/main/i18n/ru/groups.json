@@ -34,6 +34,7 @@
 	"global_delay_ctr": "Глобальные настрйки линий задержки",
 
 	"impulse_response": "Импульсный отклик",
+	"input": "Вход",
 	"instrument_mixer": "Микшер инструментов",
 
 	"latency": "Задержка",
