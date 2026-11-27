@@ -481,7 +481,13 @@
 	"lookahead": "Lookahead",
 	"lookahead_duck:ms_ms": "Lookahead,\nDuck\n(ms, ms)",
 	
-	"loudness": "Loudness",	
+	"loudness": {
+		"": "Loudness",
+		"i_lufs": "I",
+		"l_lufs": "L",
+		"m_lufs": "M",
+		"s_lufs": "S"
+	},	
 	"loudness_L": "L",
 	"loudness_S": "S",
 	

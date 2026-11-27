@@ -480,7 +480,14 @@
 	"lookahead": "Предсказание",
 	"lookahead_duck:ms_ms": "Предсказ,\nЗазор\n(мс, мс)",
 	
-	"loudness": "Громкость",
+	"loudness": {
+		"": "Громкость",
+		"i_lufs": "I",
+		"l_lufs": "L",
+		"m_lufs": "M",
+		"s_lufs": "S"
+	},
+		
 	"loudness_L": "Д",
 	"loudness_S": "К",
 	
