@@ -893,6 +893,8 @@
 		"rotate": "Rotate",
 		"rms": "RMS",
 		"stereo": "Stereo",
+		"t_rue_peak": "TP",
+		"true_peak": "True Peak",
 		"width": "Width",
 		"wet": "Wet",
 		"wet:db": "Wet\n(dB)"
