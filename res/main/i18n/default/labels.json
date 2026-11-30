@@ -521,6 +521,7 @@
 	"measure": "Measure",
 	"memory:mb": "Memory (MB)",
 	"metering": {
+		"": "Metering",
 		"ballistics": "Ballistics",
 		"channel": "Channel",
 		"damping": "Damping",
