@@ -962,6 +962,8 @@
 	"time_:ms": "Time (ms)",
 	"time_drifting": "Time drifting",
 	"time:ms": "Time\n(ms)",
+	
+	"trim": "Trim",
 
 	"type": "Type",
 
