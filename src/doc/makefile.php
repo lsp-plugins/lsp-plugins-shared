@@ -3,14 +3,14 @@
 	$PHPDIR     = isset($argv[1]) ? $argv[1] : '.';
 
 	// Include common modules
-	require_once("${PHPDIR}/inc/menu.php");
-	require_once("${PHPDIR}/inc/plugins.php");
+	require_once("{$PHPDIR}/inc/menu.php");
+	require_once("{$PHPDIR}/inc/plugins.php");
 
 	// Include configuration
-	require_once("${PHPDIR}/config/plugins.php");
+	require_once("{$PHPDIR}/config/plugins.php");
 	sort_plugins();
 
-	require_once("${PHPDIR}/config/menu.php");
+	require_once("{$PHPDIR}/config/menu.php");
 
 	// Generate list of files
 	$ITEMS      = array();

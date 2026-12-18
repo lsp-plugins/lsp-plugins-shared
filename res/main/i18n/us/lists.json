@@ -388,6 +388,7 @@
 		"hardclip": "Hard clip",
 		"hyperbolic_tangent": "Hyperbolic tangent",
 		"logistic": "Logistic",
+		"off": "Off",
 		"parabolic": "Parabolic",
 		"sine": "Sine",
 		"smootherstep": "Smootherstep",

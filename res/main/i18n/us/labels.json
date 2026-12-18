@@ -126,6 +126,7 @@
 		"Ch_2": "Ch2",
 		"Ch_3": "Ch3",
 		"Ch_4": "Ch4",
+		"D_im": "D",
 		"Ext_ernal": "Ext",
 		"H_old": "H",
 		"I_nspect": "I",
@@ -481,7 +482,13 @@
 	"lookahead": "Lookahead",
 	"lookahead_duck:ms_ms": "Lookahead,\nDuck\n(ms, ms)",
 	
-	"loudness": "Loudness",	
+	"loudness": {
+		"": "Loudness",
+		"i_lufs": "I",
+		"l_lufs": "L",
+		"m_lufs": "M",
+		"s_lufs": "S"
+	},	
 	"loudness_L": "L",
 	"loudness_S": "S",
 	
@@ -515,6 +522,7 @@
 	"measure": "Measure",
 	"memory:mb": "Memory (MB)",
 	"metering": {
+		"": "Metering",
 		"ballistics": "Ballistics",
 		"channel": "Channel",
 		"damping": "Damping",
@@ -842,6 +850,7 @@
 		"compensate": "Compensate",
 		"curr_ent": "Curr",
 		"dc_compensate": "DC compensate",
+		"dc_cut": "DC cut",
 		"dc_offset": "DC offset",
 		"drive": "Drive",
 		"dry": "Dry",
@@ -876,12 +885,20 @@
 		"phase_invert": "Phase Invert",
 		"positive": "Positive",
 		"positive_width": "Positive Width",
+		"post-balance": "Post\nbalance",
+		"post-gain": "Post gain",
+		"pre-balance": "Pre\nbalance",
+		"pre-gain": "Pre gain",
 		"profile": "Profile",
 		"raise": "Raise",
 		"reference": "Reference",
 		"relative": "Relative",
+		"rotate": "Rotate",
 		"rms": "RMS",
+		"side_cut": "Side cut",
 		"stereo": "Stereo",
+		"t_rue_peak": "TP",
+		"true_peak": "True Peak",
 		"width": "Width",
 		"wet": "Wet",
 		"wet:db": "Wet\n(dB)"
@@ -946,6 +963,8 @@
 	"time_:ms": "Time (ms)",
 	"time_drifting": "Time drifting",
 	"time:ms": "Time\n(ms)",
+	
+	"trim": "Trim",
 
 	"type": "Type",
 

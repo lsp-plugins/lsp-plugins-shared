@@ -34,6 +34,7 @@
 	"global_delay_ctr": "Global Delay Line Controls",
 
 	"impulse_response": "Impulse Response",
+	"input": "Input",
 	"instrument_mixer": "Instrument Mixer",
 
 	"latency": "Latency",
@@ -51,6 +52,7 @@
 	"midi_setup": "MIDI Setup",
 	"mix": "Mix",
 	"monitoring": "Monitoring",
+	"ms_adjust": "Mid/Side Adjust",
 
 	"oscillator_function": "Oscillator Function",
 	"oscilloscope": {
@@ -107,6 +109,8 @@
 	"signal": "Signal",
 	"signal_n": "Signal {@id}",
 	"signals": "Signals",
+	
+	"stereo_adjust": "Stereo Adjust",
 
 	"test_signal": "Test Signal",
 	"tempo_settings": "Tempo Settings",
